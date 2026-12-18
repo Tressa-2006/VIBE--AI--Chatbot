@@ -1,0 +1,183 @@
+text,mood
+I feel really happy today,Happy
+I am smiling and everything feels wonderful,Happy
+I had amazing news and feel joyful,Happy
+I'm in a great mood,Happy
+Today has been brilliant and I feel positive,Happy
+I feel grateful for everything,Happy
+I can't stop smiling,Happy
+I'm excited about how well things are going,Happy
+I feel cheerful and full of joy,Happy
+Everything is going right today,Happy
+I feel loved and appreciated,Happy
+I am having such a lovely day,Happy
+That made me so happy,Happy
+I feel optimistic about the future,Happy
+I'm laughing and enjoying myself,Happy
+I feel content and delighted,Happy
+I'm proud of what I achieved,Happy
+This is the best day,Happy
+I feel sunshine and happiness,Happy
+I'm pleased with how things turned out,Happy
+I feel really sad and low,Sad
+I miss someone and feel lonely,Sad
+I want to cry today,Sad
+Nothing seems to be going right,Sad
+I feel disappointed and upset,Sad
+I feel heartbroken,Sad
+I have been feeling down all day,Sad
+I feel empty and alone,Sad
+I am grieving and struggling,Sad
+I wish things were different,Sad
+I feel like crying,Sad
+I'm not enjoying anything right now,Sad
+I feel miserable,Sad
+I am upset about what happened,Sad
+I feel a bit hopeless,Sad
+I miss the way things used to be,Sad
+I feel rejected,Sad
+Today has been emotionally difficult,Sad
+I feel tearful and exhausted,Sad
+I am struggling with sadness,Sad
+I feel peaceful and relaxed,Calm
+I am calm and taking things slowly,Calm
+I feel balanced and settled,Calm
+I just want a quiet evening,Calm
+I'm enjoying a peaceful moment,Calm
+I feel at ease,Calm
+I am relaxed after a long day,Calm
+I feel centred and comfortable,Calm
+Everything is quiet and peaceful,Calm
+I want something gentle to listen to,Calm
+I feel refreshed and clear minded,Calm
+I'm taking a moment to breathe,Calm
+I feel tranquil,Calm
+I am unwinding at home,Calm
+I feel patient and unbothered,Calm
+I want a mellow atmosphere,Calm
+I feel serene,Calm
+I'm enjoying the silence,Calm
+I feel comfortable with how things are,Calm
+I want to relax and switch off,Calm
+I feel full of energy,Energetic
+I want to dance all night,Energetic
+I'm hyped and ready to go,Energetic
+I feel excited and pumped,Energetic
+I need music that gets me moving,Energetic
+I feel unstoppable,Energetic
+I'm ready for a big night out,Energetic
+I have so much energy today,Energetic
+I want something upbeat,Energetic
+I'm buzzing with excitement,Energetic
+I feel motivated and alive,Energetic
+Let's get the party started,Energetic
+I want a fast energetic beat,Energetic
+I'm feeling adventurous,Energetic
+I can't sit still,Energetic
+I feel inspired to do things,Energetic
+I'm ready to take on the day,Energetic
+I want music with a strong beat,Energetic
+I'm excited to go out,Energetic
+I feel lively and enthusiastic,Energetic
+I am so angry right now,Angry
+I feel frustrated and annoyed,Angry
+That made me furious,Angry
+I am fed up with everything,Angry
+I feel irritated,Angry
+I cannot believe they did that,Angry
+I'm so mad about what happened,Angry
+I feel resentful,Angry
+I want something intense,Angry
+I'm frustrated and losing patience,Angry
+I feel annoyed with everyone,Angry
+That situation made me angry,Angry
+I am sick of being treated this way,Angry
+I feel rage building up,Angry
+I'm irritated by this,Angry
+I feel disrespected,Angry
+I am not in the mood to talk,Angry
+I'm boiling with anger,Angry
+I feel bitter about it,Angry
+I need to let off some steam,Angry
+I feel nervous about tomorrow,Anxious
+I am worried something will go wrong,Anxious
+I feel anxious and overwhelmed,Anxious
+My mind will not stop racing,Anxious
+I am stressed about everything,Anxious
+I feel panicky,Anxious
+I'm scared about what might happen,Anxious
+I keep overthinking,Anxious
+I feel uneasy and tense,Anxious
+I am worried about my future,Anxious
+I feel overwhelmed by my responsibilities,Anxious
+I cannot switch my brain off,Anxious
+I am nervous and uncertain,Anxious
+I feel on edge,Anxious
+I keep imagining the worst,Anxious
+I'm stressed about my exams,Anxious
+I feel frightened,Anxious
+I am struggling to relax because I worry,Anxious
+I feel tense about this situation,Anxious
+I am nervous about meeting everyone,Anxious
+
+text,mood
+"I feel miserable and want to be left alone",sad
+"Everything feels heavy today",sad
+"I miss how things used to be",sad
+"I feel disappointed with everything",sad
+"I just want something slow and emotional",sad
+"My day has been really difficult",sad
+"I feel lonely and disconnected",sad
+"I cannot find anything to smile about",sad
+"I feel heartbroken",sad
+"I need music that understands my sadness",sad
+"I'm worried about what might happen tomorrow",anxious
+"My thoughts won't stop racing",anxious
+"I feel nervous about everything",anxious
+"I cannot seem to relax",anxious
+"I keep overthinking small things",anxious
+"I feel overwhelmed and stressed",anxious
+"My mind feels restless",anxious
+"I'm scared about an upcoming situation",anxious
+"I feel tense and unsettled",anxious
+"I need something peaceful to help me unwind",anxious
+"I feel cheerful and positive today",happy
+"Everything seems to be going right",happy
+"I'm in such a good mood",happy
+"I feel grateful and content",happy
+"I cannot stop smiling",happy
+"Today has been amazing",happy
+"I feel loved and appreciated",happy
+"I want music that makes me smile",happy
+"I'm enjoying every moment",happy
+"I feel full of joy",happy
+"I am absolutely furious",angry
+"Everything is getting on my nerves",angry
+"I feel extremely frustrated",angry
+"I'm annoyed by how things turned out",angry
+"I need music to match my irritation",angry
+"I feel like shouting",angry
+"I'm fed up with everything",angry
+"That situation made me so angry",angry
+"I feel bitter and resentful",angry
+"I'm struggling to control my temper",angry
+"I feel relaxed and comfortable",calm
+"I want something gentle and peaceful",calm
+"My mind feels quiet today",calm
+"I feel completely at ease",calm
+"I want to listen to soothing music",calm
+"I'm enjoying a peaceful afternoon",calm
+"I feel balanced and settled",calm
+"I want to escape the noise and relax",calm
+"Nothing is bothering me right now",calm
+"I feel calm and refreshed",calm
+"I feel ready to dance all night",energetic
+"I have so much energy today",energetic
+"I want something upbeat and lively",energetic
+"I'm feeling adventurous and excited",energetic
+"I want music that gets me moving",energetic
+"I feel motivated and unstoppable",energetic
+"I'm ready for a night out",energetic
+"I want something with a strong beat",energetic
+"I feel active and enthusiastic",energetic
+"I'm full of excitement",energetic
